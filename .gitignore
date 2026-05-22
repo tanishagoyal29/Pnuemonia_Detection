@@ -24,3 +24,6 @@ webapp/frontend/dist/
 .DS_Store
 Thumbs.db
 *.log
+
+# Stitch Platform Data
+stitch_pneumovision_ai_diagnostic_platform/
