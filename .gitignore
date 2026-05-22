@@ -1,0 +1,26 @@
+# Datasets (Extracted and raw chest X-ray images)
+ML model Build/train/
+ML model Build/val/
+ML model Build/test/
+
+# Python caching and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.venv
+venv/
+ENV/
+
+# Node dependencies and build files
+node_modules/
+webapp/frontend/node_modules/
+webapp/frontend/dist/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+*.log
